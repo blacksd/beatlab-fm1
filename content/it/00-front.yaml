@@ -17,9 +17,9 @@ pages:
       left:
       - h3: I colori dei pallini
       - legend:
-          tap: Premilo e lascialo subito. Veloce!
+          tap: Premilo e lascialo andare subito. Velocemente!
           press: Premi un tasto (bianco o nero).
-          hold: Tieni il dito GIÙ mentre fai la cosa successiva.
+          hold: Tieni premuto mentre fai la cosa successiva.
           turn: Gira una manopola. Uno scatto alla volta, o falla girare.
           look: Controlla lo schermo.
       right:
@@ -41,7 +41,7 @@ pages:
       title: Missioni
       items:
       - Alla fine di ogni sezione c'è una missione. Spunta la casella quando l'hai fatta.
-      - Non ci sono risposte sbagliate. Se suona bene, È figo.
+      - Non ci sono risposte sbagliate. Se suona bene, VA bene.
   - road:
       title: Il tuo viaggio
       items: [1 · Conoscilo, 2 · Beat, 3 · Suoni & FX, 4 · Melodia, 5 · Canzoni]
