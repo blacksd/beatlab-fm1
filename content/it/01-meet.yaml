@@ -45,7 +45,7 @@ pages:
       - h3: Tasti
       - p: I tasti suonano note e batteria. Ma fanno anche TANTI altri lavori. Vedrai.
 
-- title: Conosci i tasti
+- title: Impara i tasti
   lead: >-
     Questo libro chiama i tasti per **numero**. I tasti bianchi vanno da 1 a 16, da sinistra a destra.
     I tasti neri vanno da B1 a B11.
@@ -139,9 +139,9 @@ pages:
           colour: hold
           title: TIENI
           body: |
-            Tieni il dito sopra.
+            Tieni premuto.
 
-            Mentre tieni premuto, tasti e manopole fanno **nuovi lavori**. Questo si chiama **layer**.
+            Tasti e manopole fanno **nuove cose** mentre tieni premuto. Questo si chiama **layer**.
             Lascia e torna tutto normale.
   - h3: "Prova: il layer del mixer"
   - cols:
