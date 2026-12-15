@@ -22,6 +22,7 @@ PDFs for all languages are attached to the [latest release](../../releases/lates
 - **Čeština (`cs`)** — `beatlab-cs.pdf` (translated by [@youngfirestarter](https://github.com/youngfirestarter))
 - **Dansk (`da`)** — `beatlab-da.pdf` (translated by [@jsmpereira](https://github.com/jsmpereira))
 - **Français (`fr`)** — `beatlab-fr.pdf` (translated by [@barraudf](https://github.com/barraudf))
+- **Italiano (`it`)** — `beatlab-it.pdf` (translated by [@blacksd](https://github.com/blacksd))
 - **Português do Brasil (`pt-BR`)** — `beatlab-pt-BR.pdf` (translated by [@itsmegrave](https://github.com/itsmegrave))
 
 Want to add your language? See [Adding a language](CONTRIBUTING.md#adding-a-language).
